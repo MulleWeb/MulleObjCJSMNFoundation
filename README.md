@@ -33,7 +33,7 @@ Adds JSON capability for property lists via categories to **NSPropertyListSerial
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleObjCJSMNFoundation to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleObjCJSMNFoundation to your project:
 
 ``` sh
 mulle-sde add github:MulleWeb/MulleObjCJSMNFoundation
@@ -43,7 +43,7 @@ mulle-sde add github:MulleWeb/MulleObjCJSMNFoundation
 
 ### Install with mulle-sde
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleObjCJSMNFoundation and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleObjCJSMNFoundation and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
