@@ -1,6 +1,6 @@
 cmake_minimum_required( VERSION 3.13...99.99)
 
-project( MulleObjCJSMNFoundation VERSION 0.18.13 LANGUAGES C)
+project( MulleObjCJSMNFoundation VERSION 0.18.14 LANGUAGES C)
 
 set( MULLE_PROJECT_TYPE "Library")
 

@@ -1,3 +1,12 @@
+### 0.18.14
+
+
+
+
+
+* restructured agent guidance around a situation-to-command table
+* documented mulle-c and mulle-objc conventions, memory helpers, and build-file rules
+
 ### 0.18.13
 
 
