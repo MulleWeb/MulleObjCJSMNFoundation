@@ -10,7 +10,6 @@
       repo="MulleObjCJSMNFoundation";
       homepage="https://github.com/MulleWeb/MulleObjCJSMNFoundation";
       license="UNLICENSED";
-      version="0.18.14";
    };
    dependencies =
    (
