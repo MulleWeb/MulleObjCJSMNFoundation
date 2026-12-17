@@ -1,0 +1,7 @@
+escapes: 52 bytes
+71 3d 22 20 62 3d 5c 20 73 3d 2f 20 62 3d 08 20 66 3d 0c 20 6e 3d 0a 20 72 3d 0d 20 74 3d 09 20 75 6d 6c 61 75 74 3d c3 a4 20 65 6d 6f 6a 69 3d f0 9f 98 80
+default mode: rejected, incomplete: 0
+data mode: 5 bytes
+78 00 79 01 7a
+key: "model"
+value: "code"
